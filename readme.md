@@ -108,6 +108,7 @@ Projeto desenvolvido como atividade acadêmica da disciplina de Banco de Dados.
 * Pedro Emmanuel Lacerda de Alcantara
 * João Pedro dos Santos Neto
 * Caique Ribeiro de Amorim
+* Hendryll Gabriel de Almeida Silva
 
 ---
 
